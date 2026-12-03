@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm a Python & Machine Learning Developer 👋
 
-<!--
-**AmiraliAghakasiri/AmiraliAghakasiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Technical Skills
 
-Here are some ideas to get you started:
+- **Python:** Proficient in Basic and Advanced Python Programming.
+- **Machine Learning:** Proficient in Supervised and Unsupervised Learning.
+- **Deep Learning:** Strong knowledge of Deep Learning concepts and techniques.
+- **Database Management:** Proficient in PostgreSQL and relational database management.
+- **Data Visualization & Business Intelligence:** Proficient in Microsoft Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 💻 Programming Languages
+
+- Python
+- SQL
+
+## 🛠️ Technologies & Tools
+
+- PostgreSQL
+- Microsoft Power BI
+- Machine Learning
+- Deep Learning
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence (AI)
+- Machine Learning & Deep Learning
+- Data Science
+- Data Analysis
+- Business Intelligence
+
+---
+
+*Passionate about data, artificial intelligence, and developing data-driven solutions.*
+
 -->
