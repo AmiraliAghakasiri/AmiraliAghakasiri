@@ -1,5 +1,5 @@
 # Hi, I'm a Python & Machine Learning Developer 👋
-![Advanced_phyton]( https://img.shields.io/badge/Advanced_phyton_yellow)
+![Advanced_phyton]( https://img.shields.io/badge/Advanced_phyton-yellow)
 ## 🚀 Technical Skills
 
 - **Python:** Proficient in Basic and Advanced Python Programming.
