@@ -31,5 +31,3 @@
 ---
 
 *Passionate about data, artificial intelligence, and developing data-driven solutions.*
-
--->
